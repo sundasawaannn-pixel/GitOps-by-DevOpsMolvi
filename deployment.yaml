@@ -16,9 +16,9 @@ spec:
     spec:
       containers:
         - name: node-app
-          image: 559050236729.dkr.ecr.us-east-1.amazonaws.com/dev/nodeimages:latest
-          ports:
-            - containerPort: 8080
+          image: nginx:1.27-alpine
+         ports:
+      - containerPort: 80
           resources:
             limits:
               cpu: 500m
