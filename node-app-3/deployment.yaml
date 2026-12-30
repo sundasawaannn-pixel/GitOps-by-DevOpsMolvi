@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: node-app-3
+  labels:
+    app: node-app-3
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: node-app-3
+  template:
+    metadata:
+      labels:
+        app: node-app-3
+    spec:
+      containers:
+        - name: nginx
+          image: nginx:latest
+          ports:
+            - containerPort: 80
